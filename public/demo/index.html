@@ -14,7 +14,7 @@
   <style>
     * { box-sizing:border-box }
     :root { color-scheme:dark; --line:#ffffff26; --accent:#a4d8ff }
-    body { margin:0; background:linear-gradient(130deg,#050914da,#060c18ed 55%,#03060df2),url('../textures/sky.jpg') center/cover fixed; min-height:100vh; font:16px/1.55 system-ui,sans-serif; color:#f5f8ff }
+    body { margin:0; background:radial-gradient(ellipse at 22% 26%,#0e203b 0,#070d19 40%,#03060d 85%) fixed; min-height:100vh; font:16px/1.55 system-ui,sans-serif; color:#f5f8ff }
     header,main,footer { width:min(90%,1230px); margin:auto }
     header,footer,header a,figcaption,.primary,nav a { display:flex; align-items:center; justify-content:space-between; gap:12px }
     header { padding:22px 0; border-bottom:1px solid var(--line) }
@@ -56,11 +56,11 @@
   </header>
   <main>
     <figure>
-      <video controls playsinline preload="metadata" poster="./preview.jpg" aria-label="Orbita flight preview" aria-describedby="description">
-        <source src="./orbita.mp4" type="video/mp4">
+      <video controls playsinline preload="none" poster="./cover.jpg" aria-label="Orbita flight preview" aria-describedby="description">
+        <source src="./stream.mp4" type="video/mp4">
         <a href="./orbita.mp4">Watch the MP4</a>
       </video>
-      <figcaption><span>30 seconds · Silent with captions</span><a href="./orbita.mp4" download>Download MP4</a></figcaption>
+      <figcaption><span>30 seconds · 2.1 MB · Captioned</span><a href="./orbita.mp4" download>Download HD · 11 MB</a></figcaption>
     </figure>
     <section>
       <div class="eyebrow">Interactive 3D explorer</div>
