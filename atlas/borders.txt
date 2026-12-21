@@ -1,0 +1,18 @@
+Country outlines and continent silhouettes
+
+Made with Natural Earth. Free vector and raster map data at naturalearthdata.com.
+Natural Earth 1:50m Cultural Vectors, Admin 0 – Countries, public domain.
+https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/
+https://www.naturalearthdata.com/about/terms-of-use/
+
+The country geometry is quantized to 0.0001 degrees. The display lines are
+simplified. Continent icons use merged, projected and simplified outlines.
+The Europe–Asia division near the Urals is illustrative.
+
+The lookup uses Natural Earth's ISO_A2_EH attribute, including XK for Kosovo.
+Mapped islands and overseas territories have separate country codes where
+the source provides distinct geometry. Somaliland and northern Cyprus are
+grouped with Somalia and Cyprus for lookup. The Siachen Glacier feature has
+no separate ISO code and is omitted. Some small territories and coastal
+features are absent at this map scale. Boundaries are illustrative and do
+not imply a position on sovereignty.

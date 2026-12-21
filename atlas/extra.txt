@@ -1,0 +1,48 @@
+Orbita Earth Atlas
+Supplemental offline maps for Algiers, Addis Ababa and Cairo
+
+OpenFreeMap · © OpenMapTiles · Data from © OpenStreetMap contributors
+https://openfreemap.org/
+https://www.openmaptiles.org/
+https://www.openstreetmap.org/copyright
+
+The OpenStreetMap data in extra.bin is distributed under the Open
+Database License (ODbL) 1.0. Keep the attribution and license notices
+with any redistribution of these samples.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The cartographic design of the OpenMapTiles schema is licensed under
+Creative Commons Attribution 4.0 by MapTiler.com and OpenMapTiles
+contributors.
+https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md
+https://creativecommons.org/licenses/by/4.0/
+
+OpenFreeMap TileJSON 3.0.0, dataset version 3.16.0
+https://tiles.openfreemap.org/planet
+https://tiles.openfreemap.org/planet/20261214_190122_pt/14/{x}/{y}.pbf
+
+Downloaded 21 December 2026. This archive contains 27 unchanged vector
+tile payloads at zoom 14 in Web Mercator XYZ coordinates. The archive
+uses gzip compression. Its first line is a JSON index mapping each x/y
+key to a byte offset and length in the subsequent binary data.
+
+Each sample covers a three-by-three tile grid around a GeoNames city
+center from the bundled place index. See places.txt for the index credits.
+
+Algiers, Algeria (36.73225 N, 3.08746 E)
+8331/6391  8332/6391  8333/6391
+8331/6392  8332/6392  8333/6392
+8331/6393  8332/6393  8333/6393
+
+Addis Ababa, Ethiopia (9.02497 N, 38.74689 E)
+9954/7778  9955/7778  9956/7778
+9954/7779  9955/7779  9956/7779
+9954/7780  9955/7780  9956/7780
+
+Cairo, Egypt (30.06263 N, 31.24967 E)
+9613/6755  9614/6755  9615/6755
+9613/6756  9614/6756  9615/6756
+9613/6757  9614/6757  9615/6757
+
+Coverage and detail depend on the source map. Orbita estimates some 3D
+building characteristics. See maps.txt for additional map credits.

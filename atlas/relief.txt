@@ -1,0 +1,38 @@
+Global relief and land mask
+
+NOAA National Centers for Environmental Information. 2022. ETOPO 2022 15
+Arc-Second Global Relief Model. NOAA National Centers for Environmental
+Information. https://doi.org/10.25921/fd45-gt74. Accessed 21 December 2026.
+The surface elevation grid used here is NOAA's 60 arc-second release.
+https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif
+NOAA dedicates these data to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Made with Natural Earth. Land v5.1.1 and Lakes v5.0.0 at 1:10 million scale
+are in the public domain.
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip
+https://www.naturalearthdata.com/about/terms-of-use/
+
+The offline relief.png is a derived, north-up equirectangular grid covering
+180 degrees west to 180 degrees east, 90 degrees north to 90 degrees south.
+Cells contain average ETOPO land elevations in metres relative to EGM2008.
+Natural Earth coastlines and lakes mask the source grid. A cell with at
+least one-third land coverage retains land elevation. Coastal outliers
+below -40 m next to high ground were suppressed, and depths are limited
+to -440 m. The 8192 by 4096 grid has about 4.9 km spacing at the equator.
+The app decodes the square-root quantization before bilinear interpolation.
+Water uses code 0 and displays at sea level, including mapped inland lakes.
+For land codes below 20, height is -1.25 times (code - 20) squared. For
+other land codes, height is 0.16 times (code - 20) squared.
+
+The resolution smooths peaks, valleys and coastlines. Small islands and
+narrow waterways can disappear. This visualization cannot supply survey
+or navigation data. NOAA and NCEI make no warranty of completeness or
+accuracy.
+
+Surface colors come from the separate Earth Day Map by Solar System Scope,
+resized for the web and licensed under CC BY 4.0. The full texture credits
+are in textures/earth/CREDITS.txt.
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/

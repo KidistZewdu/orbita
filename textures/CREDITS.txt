@@ -1,0 +1,10 @@
+Milky Way and star field
+Solar System Scope, https://www.solarsystemscope.com/textures/
+Source https://www.solarsystemscope.com/textures/download/8k_stars_milky_way.jpg
+Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Resized to 4096 x 2048, re-encoded, and tinted in the website.
+
+Detailed credits for planetary textures are in earth/CREDITS.txt and
+planets/CREDITS.txt. The website renders these maps with custom lighting.
+Planet thumbnails and fallback images are rendered from the same maps
+and licensed under CC BY 4.0.

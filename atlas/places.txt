@@ -1,0 +1,29 @@
+Orbita place index
+
+GeoNames geographical database by GeoNames contributors
+https://www.geonames.org/
+https://download.geonames.org/export/dump/cities1000.zip
+https://download.geonames.org/export/dump/admin1CodesASCII.txt
+https://download.geonames.org/export/dump/countryInfo.txt
+
+Country coordinates from Google Public Data, Canonical Countries
+https://developers.google.com/public-data/docs/canonical/countries_csv
+
+Both sources are licensed under Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+The adapted place index is distributed under the same license.
+
+The index includes 172,396 populated places from cities1000, including
+towns, districts, capitals and some smaller administrative seats. Historical,
+abandoned and destroyed settlements were excluded. Fields and alternate
+names were selected, coordinates rounded and the data sorted by recorded
+population and compressed for offline search. Population figures are from
+different dates and cover different administrative boundaries.
+
+Country and territory records include the 249 ISO 3166-1 entries plus
+Kosovo under the GeoNames code XK. Retired country codes were removed.
+Some names, capitals and coordinates were updated, and local spellings,
+abbreviations and search aliases were added. Country and continent points
+are approximate map targets. For some archipelagos a representative island
+is used. The selection of names and reference points does not express a
+position on borders or sovereignty.
