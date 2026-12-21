@@ -1,0 +1,115 @@
+.system {
+  position:absolute;
+  inset:clamp(90px,13svh,175px) 0 3svh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.system h2 {
+  font-size:clamp(30px,min(4.5vw,7svh),85px);
+  letter-spacing:.1em;
+  margin:0 0 12px;
+}
+.system p {font-size:clamp(13px,1.08vw,19px);color:#c3cddc}
+.system small {font-size:clamp(11px,.84vw,15px);color:#a5b1c5;letter-spacing:.016em}
+.orbits {
+  --unit:clamp(60px,min(10.4vw,16svh),220px);
+  position:relative;
+  width:min(87vw,165svh);
+  flex:1;
+  margin:min(4svh,48px) 0;
+  pointer-events:none;
+}
+.orbits>canvas {position:absolute;inset:0;width:100%;height:100%}
+.sun,.orbit {
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+}
+.sun {
+  width:var(--unit);
+  aspect-ratio:1;
+  background:radial-gradient(circle at 46% 45%, #ffea8e96, #ffc35740 51%, #ffe9949c 69%, #fff),
+    url('/textures/planets/2k_sun.jpg') center / cover;
+  box-shadow:0 0 4px 1px #fffade,0 0 .15em #ffd266,0 0 .35em #ff941788,0 0 .9em #ff800e77,0 0 2em #ff720b48;
+  font-size:var(--unit);
+  animation:solar-glow 6s ease-in-out infinite alternate;
+}
+@keyframes solar-glow {
+  from {filter:saturate(1.08)}
+  to {filter:brightness(1.1) saturate(1.18)}
+}
+.orbit {
+  --phi:var(--angle);
+  --size:max(17px,calc(var(--unit) * var(--diameter)));
+  width:var(--width);
+  height:var(--width);
+  border:1px solid #a2cafb38;
+  transition:border-color .35s;
+}
+.orbit button {
+  position:absolute;
+  left:calc(50% + 50% * cos(var(--phi)));
+  top:calc(50% + 50% * sin(var(--phi)));
+  transform:translate(-50%,-50%);
+  display:grid;
+  place-items:center;
+  pointer-events:auto;
+  width:max(46px,var(--size));
+  height:max(42px,var(--size));
+  border-radius:50%;
+}
+.orbit img {
+  position:absolute;
+  width:calc(var(--size) * 1.5);
+  rotate:calc(var(--phi) - 32deg);
+  transition:scale .32s, filter .32s;
+  pointer-events:none;
+}
+.orbit .ringed {rotate:180deg;width:calc(var(--size) * 2.5)}
+.orbit span {
+  position:absolute;
+  top:calc(50% + var(--size) * .5 + 8px);
+  padding:2px 3px;
+  font-size:clamp(13px,1.06vw,19px);
+  line-height:1.25;
+  font-weight:500;
+  color:#eff5ff;
+  text-shadow:0 1px 3px #03050f,0 0 8px #03050f,0 0 12px #03050f;
+  transition:color .3s, translate .3s;
+}
+.orbit:focus-within,.orbit:has(button:hover) {border-color:color-mix(in srgb,var(--tint) 65%,transparent);z-index:2}
+.orbit button:is(:hover,:focus-visible) img {scale:1.18;filter:brightness(1.22)}
+.orbit button:is(:hover,:focus-visible) span {color:var(--tint);translate:0 4px}
+
+@media (max-aspect-ratio: 1/1), (max-width:600px) and (min-height:520px) {
+  .orbits {--unit:clamp(48px,min(15vw,9svh),140px);width:min(86vw,72svh);max-height:138vw;margin:auto 0}
+  .system {inset:clamp(80px,12svh,155px) 0 3svh}
+  .system p {margin-bottom:3.5svh}
+  .system small {margin-top:3svh}
+  .orbit {--phi:var(--portrait);width:calc(var(--width)*.94 + 6%);height:calc(var(--width)*.94 + 6%)}
+  .orbit span {font-size:clamp(11px,3vw,16px);top:calc(50% + var(--size) * .5 + 4px)}
+}
+@media (max-height:600px) {
+  .system {inset:70px 0 12px}
+  .system h2 {font-size:24px;margin-bottom:6px}
+  .system p,.system small {font-size:11px}
+  .orbit span {font-size:11px}
+}
+@media (prefers-reduced-motion: reduce) {
+  .sun {animation:none}
+  .orbit img,.orbit span,.orbit {transition:none}
+}
+@media (min-width:500px) and (max-height:519px) {
+  body[data-view=system] {min-height:max(320px,100dvh)}
+  .system {inset:64px 0 8px}
+  .system h2 {font-size:20px}
+  .orbits {--unit:min(9vw,15svh);margin:2svh 0}
+  .orbit span {top:calc(50% + var(--size) * .5 + 3px)}
+}
+@media (max-height:380px) and (orientation:landscape) {
+  .system p {display:none}
+}

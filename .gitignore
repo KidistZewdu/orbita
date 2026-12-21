@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+.local/
+.npm-cache/
+.env*
+*.log
+/Orbita.html

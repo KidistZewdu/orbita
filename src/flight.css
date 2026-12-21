@@ -1,0 +1,112 @@
+.flight .viewport {position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+.flight .viewport:active {cursor:grabbing}
+.flight .vignette {position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#020815bd,transparent 18%,transparent 76%,#020511d4),radial-gradient(ellipse at center,transparent 57%,#0003)}
+.flight .reticle {position:absolute;left:50%;top:50%;translate:-50% -50%;pointer-events:none;opacity:.72;color:#ddefff;filter:drop-shadow(0 1px 3px #000)}
+.reticle svg {width:42px;height:42px;stroke-width:1.25}
+.waypoint {position:absolute;transform:translate(-50%,-50%);font:500 13px Inter,sans-serif;display:flex;align-items:center;gap:7px;white-space:nowrap;text-shadow:0 0 5px #000,0 0 12px #000;color:#e8f3ff;padding:9px 10px;border:1px solid transparent;border-radius:24px;transition:background .2s,border-color .2s}
+.waypoint i {display:block;width:8px;height:8px;transform:rotate(45deg);border:1.3px solid #addafe;box-shadow:0 0 12px #2d98f9aa}
+.waypoint:hover,.waypoint:focus-visible {background:#081935e0;border-color:#a7d1ff88}
+.waypoint:hover i {background:#9cddff}
+.flight-hud {position:absolute;bottom:5.25%;left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;align-items:center;gap:20px;pointer-events:none}
+.flight-hud button {pointer-events:auto}
+.telemetry {min-width:145px;text-shadow:0 0 12px #010510}
+.telemetry h2 {font:500 clamp(26px,2.25vw,44px)/1.2 var(--display);margin-top:6px;letter-spacing:-.035em}
+.pilot-mode {display:flex;gap:8px;align-items:center;color:var(--accent);font-size:12px;font-weight:560;text-transform:uppercase;letter-spacing:.17em}
+.pilot-mode svg {width:17px;height:17px;rotate:34deg}
+.trip-bar {background:#c2d8f847;border-radius:3px;height:3px;margin-top:14px;overflow:hidden}
+.trip-bar i {display:block;width:100%;height:100%;background:var(--accent);transform-origin:left}
+.tools,.dest-toggle,.abort,.shortcuts,.shortcuts span {display:flex;align-items:center;justify-content:center}
+.tools {gap:13px}
+.tools .round {height:47px;width:47px;backdrop-filter:blur(12px);background-color:#111c3080}
+.tools .round:hover,.tools .round[aria-pressed=true] {background-color:#22528999;border-color:#88c3ffb3}
+.tools svg {width:20px;height:20px}
+.dest-toggle,.abort {border-radius:100px;font-weight:580;gap:10px;font-size:15px;height:49px;padding:0 19px;background:#f5f8fc;color:#040c18}
+.dest-toggle:hover,.abort:hover {background:white;box-shadow:0 0 22px #77c2ff42}
+.dest-toggle svg {stroke-width:1.75}
+.flight kbd {font:500 12px Inter,sans-serif;border:1px solid #bfd4eb5c;padding:3px 6px;border-radius:5px;line-height:1.2;background:#13243c80;color:#f5f8fc}
+.dest-toggle kbd,.abort kbd {border-color:#13284244;background:none;color:#394764;margin-left:3px}
+.abort {position:absolute;left:50%;bottom:5.75%;transform:translateX(-50%);background:#0b172dc9;border:1px solid #ffffff55;color:white;backdrop-filter:blur(10px);font-weight:500;font-size:14px;height:44px}
+.abort:hover {background:#162641}
+.abort kbd {color:#c6d8ed;border-color:#ffffff59}
+.shortcuts {position:absolute;left:50%;translate:-50% 0;gap:26px;color:#cdd8e9;font-size:13px;text-shadow:0 1px 8px black;white-space:nowrap}
+.shortcuts span {gap:6px}
+.shortcuts span:first-child {gap:4px}
+.shortcuts span kbd:last-of-type {margin-right:4px}
+.shortcuts svg {height:20px;width:18px}
+.autopilot .shortcuts,.autopilot .reticle,.autopilot .touch-flight,.cinematic header,.cinematic .flight :is(.markers,.reticle,.flight-hud,.touch-flight,.abort) {display:none}
+.flight dialog {width:min(525px,93vw);max-height:88dvh;border-radius:24px;padding:34px;background:linear-gradient(150deg,#101e34f7,#040913f7);scrollbar-width:thin}
+.flight dialog::backdrop {background:#01061080;backdrop-filter:blur(6px)}
+.flight dialog h2 {margin:2px 0 12px;font-size:30px}
+.flight dialog .dismiss {position:absolute;right:22px;top:25px;width:37px;height:37px}
+.routes {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:22px}
+.routes button {display:flex;align-items:center;gap:12px;min-height:clamp(53px,7.6vh,82px);border-radius:13px;padding:5px 14px 5px 8px;background:#ffffff07;border:1px solid #aecdef22;font-size:15px;font-weight:500;text-align:left;transition:background .2s,border-color .2s}
+.routes button:hover,.routes button:focus-visible {background:#75b9ff1f;border-color:#9ad8ff99}
+.destination-thumb {width:48px;flex:none;display:grid;place-items:center}
+.destination-thumb img {width:100%}
+.destination-thumb .sphere {width:31px;aspect-ratio:1;border-radius:50%;display:block}
+.destination-thumb .globe-moon {background:linear-gradient(125deg,#fff4,transparent 30%,#030613 85%), url('/textures/planets/2k_moon.jpg') center/cover}
+.destination-thumb .globe-sun {background: url('/textures/planets/2k_sun.jpg') center/cover;box-shadow:0 0 18px #ffa02b9c}
+.destination-thumb svg {width:42px;height:42px;color:#bbe0ff}
+.touch-flight {display:none}
+@media (max-width:1270px) {
+  .shortcuts {gap:16px;font-size:12px;left:45%}
+  .flight-hud .round {width:42px;height:42px}
+  .dest-toggle {font-size:14px;height:44px}
+  .dest-toggle kbd {display:none}
+}
+@media (max-width:1050px) {
+  .shortcuts span:last-child {display:none}
+  .flight-hud {left:4vw;right:4vw}
+  .tools {gap:10px}
+}
+@media (max-width:830px), (pointer:coarse) {
+  .shortcuts,.abort kbd {display:none}
+  .flight-hud {bottom:max(4.2%,env(safe-area-inset-bottom))}
+  .waypoint {font-size:12px}
+}
+@media (pointer:coarse) {
+  .touch-flight {display:flex;position:absolute;bottom:20%;left:6vw;right:6vw;justify-content:space-between;align-items:center;pointer-events:none}
+  .touch-flight>* {touch-action:none;user-select:none;pointer-events:auto;border-radius:50%;border:1px solid #acd6ff77;background:#1324445e;display:grid;place-items:center;backdrop-filter:blur(5px)}
+  .thumbstick {width:84px;height:84px}
+  .thumbstick i {background:#d3eaffc9;box-shadow:0 0 15px #93cdff8f;width:30px;height:30px;border-radius:50%}
+  .thrust {width:64px;height:64px;font-size:13px;font-weight:530}
+  .thrust:active {background:#afdfff;color:#060d1a}
+}
+@media (max-width:700px) {
+  .tools {gap:7px}
+  .flight-hud {gap:12px}
+  .telemetry {min-width:0}
+  .telemetry h2 {font-size:22px}
+  .flight-hud .round {width:38px;height:38px}
+  .dest-toggle {height:40px;font-size:13px;gap:6px;padding:0 14px}
+  .dest-toggle svg {width:17px}
+  .pilot-mode {font-size:10px;letter-spacing:.11em;gap:4px}
+  .pilot-mode svg {width:14px}
+  .abort {bottom:17%;white-space:nowrap;height:38px}
+  .routes {gap:7px}
+  .flight dialog {padding:24px 17px}
+  .flight dialog .dismiss {width:32px;height:32px;top:23px;right:16px}
+  .flight dialog h2 {font-size:25px}
+  .routes button {padding:3px 6px;gap:7px;font-size:14px}
+  .destination-thumb {width:36px}
+  .destination-thumb svg {width:31px;height:31px}
+}
+@media (max-width:470px) {
+  .flight-hud {left:5.2vw;right:5.2vw;bottom:4%}
+  .tools .camera-toggle {position:absolute;right:0;bottom:calc(100% + 10px)}
+  .tools .help-toggle {position:absolute;right:45px;bottom:calc(100% + 10px)}
+  .telemetry {max-width:47%}
+  .telemetry h2 {font-size:20px}
+  .touch-flight {bottom:23%}
+  .abort {bottom:20%}
+}
+@media (max-height:510px) and (orientation:landscape) {
+  .touch-flight {bottom:26%}
+  .thumbstick {width:70px;height:70px}
+  .thrust {width:55px;height:55px}
+  .telemetry h2 {font-size:19px}
+  .telemetry .trip-bar {margin-top:5px}
+  .abort {bottom:22%}
+  .flight-hud {bottom:3%}
+  .shortcuts {display:none}
+}

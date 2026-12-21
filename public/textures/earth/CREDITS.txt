@@ -1,0 +1,26 @@
+Earth globe textures
+
+Solar System Scope created these maps using sources including NASA's Blue Marble.
+https://www.solarsystemscope.com/textures/
+The original maps and the adaptations here are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+All maps were resized from 8192 by 4096 to 4096 by 2048 and re-encoded for
+the web. The images share an equirectangular projection with the prime meridian
+at the center, the north pole at the top and the antimeridian at the seam.
+
+day.jpg     Earth Day Map, sRGB JPEG
+https://www.solarsystemscope.com/textures/download/8k_earth_daymap.jpg
+
+night.jpg   Earth Night Map, sRGB JPEG
+https://www.solarsystemscope.com/textures/download/8k_earth_nightmap.jpg
+
+clouds.jpg  Earth Clouds, grayscale JPEG with white cloud cover
+https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg
+
+water.png   Earth Specular Map, grayscale PNG with white oceans
+https://www.solarsystemscope.com/textures/download/8k_earth_specular_map.tif
+
+normal.jpg  Earth Normal Map, RGB JPEG with tangent-space normals
+https://www.solarsystemscope.com/textures/download/8k_earth_normal_map.tif

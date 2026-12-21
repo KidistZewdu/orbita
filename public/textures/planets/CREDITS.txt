@@ -1,0 +1,22 @@
+Solar System Scope textures
+
+Created by Solar System Scope using NASA imagery and elevation data.
+https://www.solarsystemscope.com/textures/
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The following original files are included unchanged. The website renders
+them on 3D models with its own lighting and shading. Solar System Scope
+adjusted colors for clarity and filled unmapped areas with simulated terrain.
+
+https://www.solarsystemscope.com/textures/download/2k_mercury.jpg
+https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg
+https://www.solarsystemscope.com/textures/download/2k_mars.jpg
+https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg
+https://www.solarsystemscope.com/textures/download/2k_saturn.jpg
+https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png
+https://www.solarsystemscope.com/textures/download/2k_uranus.jpg
+https://www.solarsystemscope.com/textures/download/2k_neptune.jpg
+https://www.solarsystemscope.com/textures/download/2k_sun.jpg
+https://www.solarsystemscope.com/textures/download/2k_moon.jpg

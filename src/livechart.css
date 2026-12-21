@@ -1,0 +1,73 @@
+.map-overlay,.map-preview,.map-flight,.chart-zoom,.chart-distance,.map-tools .chart-names {display:none}
+.local-flight[data-phase=surface] :is(.map-overlay,.map-preview,.chart-names) {display:flex}
+.map-overlay {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;touch-action:none}
+.local-flight.overhead .map-overlay {pointer-events:auto;cursor:grab}
+.local-flight.overhead .map-overlay:active {cursor:grabbing}
+.local-flight.overhead :is(.reticle,.camera-toggle,.map-preview) {display:none}
+.local-flight.overhead .vignette {background:linear-gradient(180deg,#011225d9,transparent 23%,transparent 78%,#021027ef)}
+.local-flight .map-tools button {font-size:14px;min-height:39px;background:#081932d9}
+.map-tools .chart-names[aria-pressed=true] {color:#b7e4ff;border-color:#99d4ff94}
+.map-tools .chart-names[aria-pressed=false] {color:#e8eef8}
+.map-tools .chart-names[aria-pressed=false] svg {opacity:.58}
+.map-preview,.map-flight {position:absolute;right:var(--pad);top:calc(4.15svh + 59px)}
+.map-preview {height:clamp(118px,17vh,172px);width:clamp(155px,15vw,217px);border-radius:18px;overflow:hidden;border:2px solid #f4fbffca;box-shadow:0 3px 15px #020a193b;background:#96c9ef}
+.map-preview canvas {position:absolute;inset:0;width:100%;height:100%}
+.map-preview span,.map-flight,.chart-zoom,.chart-distance {background:#081932da;color:white;backdrop-filter:blur(12px);border:1px solid #b8d3ed63}
+.map-preview span {display:flex;align-items:center;gap:5px;border-radius:20px;padding:5px 10px;position:absolute;right:6px;bottom:6px;font-size:13px;font-weight:600}
+.map-preview span svg,.map-flight svg {height:15px;width:15px}
+.map-preview:hover {border-color:white}
+.map-preview:hover span,.map-flight:hover,.local-flight .map-tools button:hover {background:#195486}
+.overhead .map-flight {display:flex;align-items:center;gap:8px;font-size:14px;font-weight:540;border-radius:26px;padding:0 16px;height:39px}
+.map-flight svg {rotate:33deg}
+.overhead .chart-zoom {display:grid;position:absolute;right:var(--pad);top:48%;translate:0 -50%;border-radius:24px;overflow:hidden}
+.chart-zoom button {display:grid;place-items:center;font-size:21px;font-weight:450;line-height:1;width:44px;height:44px}
+.chart-zoom button+button {border-top:1px solid #bbddff38}
+.chart-zoom button:hover {background:#195486}
+.chart-zoom svg {width:21px;height:21px}
+.overhead .chart-distance {position:absolute;display:block;bottom:calc(5.25% + 72px);left:var(--pad);min-width:51px;text-align:center;text-shadow:0 1px 4px #000;border:0;border-bottom:2px solid #fff;pointer-events:none;font:550 12px/20px Inter,sans-serif}
+.local-flight .map-sources {font-size:12px;text-shadow:0 1px 4px #000,0 1px 3px #000}
+.cinematic .flight.local-flight :is(.map-overlay,.map-flight,.chart-zoom,.map-preview,.chart-distance) {display:none}
+@media(max-width:1000px) {
+  .map-preview,.map-flight,.overhead .chart-zoom {right:4vw}
+  .local-flight .map-tools {left:4vw;gap:6px}
+  .local-flight .map-tools button {font-size:13px;padding:8px 12px}
+}
+@media(max-width:800px) {
+  .map-preview,.map-flight,.local-flight .map-tools {top:calc(2.4svh + 56px)}
+  .map-tools .chart-names span {display:none}
+  .map-preview {width:128px;height:96px;border-radius:14px}
+  .local-flight .map-tools button,.overhead .map-flight {font-size:13px;min-height:35px;height:35px;gap:6px;padding:6px 10px}
+  .overhead .chart-zoom button {width:36px;height:36px}
+  .local-flight .map-sources {font-size:10px;bottom:5px;white-space:nowrap}
+}
+@media(max-width:560px) {
+  .map-preview {width:103px;height:89px}
+  .map-preview span {font-size:12px;right:3px;bottom:3px;padding:3px 7px}
+  .local-flight .map-tools button {gap:4px;font-size:12px;padding:6px 9px}
+  .local-flight .map-tools {flex-wrap:wrap;width:calc(92% - 112px);pointer-events:none}
+  .local-flight .map-tools button {pointer-events:auto}
+  .map-tools .local-info {order:3;flex-basis:100%;max-width:max-content}
+  .overhead .chart-distance {left:50%;translate:-50%;bottom:24%}
+  .local-flight.overhead .chart-zoom {top:41%}
+  .overhead .map-flight {padding:6px 10px}
+}
+@media(max-height:565px) {
+  .map-preview,.local-flight .map-tools,.overhead .map-flight {top:62px}
+  .map-preview {width:110px;height:78px}
+  .map-preview span {padding:2px 6px;bottom:2px;right:2px}
+  .overhead .chart-zoom {top:48%;right:2vw}
+  .chart-zoom button {width:34px;height:34px}
+  .overhead .chart-distance {left:50%;translate:-50%;bottom:24%}
+}
+@media(min-width:471px) and (max-width:619px) and (max-height:650px) {
+  .local-flight[data-phase=surface] .planet-controls {left:50%;right:auto;translate:-50%;top:auto;bottom:22%}
+  .local-flight .map-tools .local-info span {display:none}
+  .local-flight .map-tools {width:auto}
+  .map-tools .local-info {order:0;flex-basis:auto}
+  .overhead .chart-distance {display:none}
+  .local-flight.overhead .chart-zoom {top:52%}
+}
+.local-flight[data-phase=surface] .reticle {display:none}
+@media(max-width:415px) {
+  .local-flight .map-sources {right:0;left:0;text-align:center;font-size:clamp(8px,2.5vw,10px)}
+}

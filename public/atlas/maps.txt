@@ -1,0 +1,99 @@
+Orbita Earth Atlas
+
+Streets, building footprints and other vector map features
+
+OpenFreeMap · © OpenMapTiles · Data from © OpenStreetMap contributors
+https://openfreemap.org/
+https://www.openmaptiles.org/
+https://www.openstreetmap.org/copyright
+
+OpenStreetMap data is available under the Open Database License (ODbL)
+1.0. The OpenStreetMap data in the bundled sample is distributed under
+the same license. Preserve attribution and the applicable license notices
+when redistributing the data.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The cartographic design of the OpenMapTiles schema is licensed under
+Creative Commons Attribution 4.0 by MapTiler.com and OpenMapTiles
+contributors. Orbita draws its own streets and generates 3D buildings
+from the tile features. Heights, roofs and façades may be estimates.
+https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md
+https://creativecommons.org/licenses/by/4.0/
+
+OpenFreeMap provides the online tiles and the 17 zoom-14 tiles packaged
+in citytiles.bin. These cover selected locations in Agra, Dubai, Giza,
+London, New York, Paris, Rio de Janeiro, Rome, Sydney and Tokyo. The
+sample contains original tile payloads with an index and gzip compression.
+The online edition uses the current tile template from the TileJSON feed.
+https://tiles.openfreemap.org/planet
+
+The sample was retrieved on 21 December 2026 from
+https://tiles.openfreemap.org/planet/20261214_190122_pt/14/{x}/{y}.pbf
+
+Tile coordinates (x/y)
+8296/5636   4824/6157   8186/5448   10707/7006   9608/6760
+15073/9831  11743/6906  14551/6452  6225/9265    8760/6088
+8298/5636   4823/6159   8761/6088   6226/9263    10709/7012
+11742/6905  14549/6451
+
+Additional online search
+
+The Search OpenStreetMap option uses Photon, hosted by komoot.
+Search results use data © OpenStreetMap contributors, ODbL 1.0.
+Orbita sends the submitted search text to Photon and displays matching
+names and coordinates. The bundled place index is separate.
+https://photon.komoot.io/
+https://github.com/komoot/photon
+
+Online terrain
+
+Mapzen Terrain Tiles, maintained by Tilezen and hosted on AWS Open Data.
+Terrain Tiles was accessed on 21 December 2026 from
+https://registry.opendata.aws/terrain-tiles/
+https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/{x}/{y}.png
+
+Orbita decodes Terrarium elevation samples, interpolates ground heights
+and flattens negative values in the online elevation layer. The online
+tiles are separate from the bundled NOAA ETOPO 2022 relief grid.
+Attribution and license terms vary by source and region.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+https://github.com/tilezen/joerd/blob/master/docs/data-sources.md
+
+* ArcticDEM terrain DEMs were created from DigitalGlobe, Inc., imagery
+  and funded under National Science Foundation awards 1043681, 1559691,
+  and 1542736.
+* Australia terrain data © Commonwealth of Australia (Geoscience
+  Australia) 2017, Creative Commons Attribution 4.0.
+* Austria terrain data © offene Daten Österreichs – Digitales
+  Geländemodell (DGM) Österreich, Creative Commons Attribution 3.0 Austria.
+* Canada terrain data contains information licensed under the Open
+  Government Licence – Canada.
+* Europe terrain data produced using Copernicus data and information
+  funded by the European Union – EU-DEM layers.
+* Global ETOPO1 terrain data from the U.S. National Oceanic and
+  Atmospheric Administration, National Centers for Environmental
+  Information, NESDIS, U.S. Department of Commerce. Public domain.
+* Mexico terrain data from INEGI, Continental relief, 2016.
+* New Zealand terrain data Copyright 2011 Crown copyright © Land
+  Information New Zealand and the New Zealand Government. All rights
+  reserved. Creative Commons Attribution 3.0 New Zealand.
+* Norway terrain data © Kartverket, Creative Commons Attribution 4.0.
+* United Kingdom terrain data © Environment Agency copyright and/or
+  database right 2015. All rights reserved. Open Government Licence v3.
+* United States 3DEP (formerly NED) and global GMTED2010 and SRTM
+  terrain data courtesy of the U.S. Geological Survey.
+
+The visualization is for exploration. Do not use it for navigation.
+For the bundled place index, borders and global relief, see places.txt,
+borders.txt and relief.txt in this directory.
+
+Supplemental city samples and map display
+
+See extra.txt for the 27 additional OpenFreeMap tiles covering Algiers,
+Addis Ababa and Cairo. Map symbols and the vector style are original to Orbita.
+Where the local vector map does not cover the visible area, interactive
+maps can display OpenStreetMap Standard raster tiles. These are loaded
+only for the current map viewport and are not part of the offline edition.
+Map data and cartography © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+https://operations.osmfoundation.org/policies/tiles/
